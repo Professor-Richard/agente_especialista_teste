@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Agente de Segurança</title>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Agente de Conscientização em Segurança de Redes</h1>
+
+    <div id="chat-box"></div>
+
+    <input type="text" id="message" placeholder="Digite sua dúvida">
+
+    <button onclick="sendMessage()">Enviar</button>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
